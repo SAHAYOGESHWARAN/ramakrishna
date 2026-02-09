@@ -1,0 +1,7 @@
+{
+  "name": "GateKeep Pro - Enterprise Visitor Management",
+  "description": "A comprehensive visitor management solution with real-time tracking, host approval workflows, and AI-powered insights for secure and efficient organizational management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
